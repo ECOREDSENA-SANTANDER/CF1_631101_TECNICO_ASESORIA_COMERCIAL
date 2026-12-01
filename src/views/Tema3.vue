@@ -24,14 +24,14 @@
     .mb-4(data-aos="fade-down")
       figure
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/kODlxbwfCSU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/NGEz1Bae9rs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
         figcaption Video. Segmentación de mercados 
     
     p Al consultar el recurso, tenga presente la siguiente pregunta orientadora:
 
-    .tarjeta.bg-color-1.text-white.text-center.mb-4.p-4(data-aos="fade")
+    .tarjeta.bg-color-1.text-white.mb-4.p-4(data-aos="fade")
       .row.justify-content-center
-        .col-lg-6
+        .col-lg-12
           h4.mb-0 ¿Por qué una empresa necesita identificar grupos de consumidores con características similares antes de definir su mercado meta?
     
     p A partir de esta contextualización, es importante comprender que la segmentación del mercado consiste en dividir un mercado amplio y heterogéneo en grupos más pequeños de consumidores que presentan características, necesidades, comportamientos o preferencias similares. Cada uno de estos grupos constituye un segmento de mercado.
@@ -207,7 +207,7 @@
               img(src='@/assets/curso/temas/t3/18.svg', alt='')
             .col-lg-10
               h4 Seleccionar el mercado meta.
-              p.mb-0 Se determina cuál o cuáles segmentos serán atendidos prioritariamente por la empresa y hacia cuáles se orientarán sus acciones de marketing.
+              p.mb-0 Se determina cuál o cuáles segmentos serán atendidos prioritariamente por la empresa y hacia cuáles se orientarán sus acciones de #[em marketing].
         
     .subt.mb-4(data-aos='fade-right')
       img(src='@/assets/curso/temas/t1/20.svg', alt='')
@@ -235,7 +235,7 @@
         .tarjeta.bg-white.p-4
           TarjetaAudio.color-acento-botones(
           texto="<b>Identificando oportunidades comerciales</b>"
-          :audio="require_src('@/assets/actividad/audio/success.mp3')")
+          :audio="require_src('@/assets/curso/temas/t3/Podcast_CF1-631101.mp3')")
           .indicador--click(v-if="mostrarIndicadorTarjetaAudio")
     
     .subt.mb-4(data-aos='fade-right')
@@ -272,8 +272,7 @@
     
     p La elección de la estrategia dependerá de los recursos disponibles, las características del producto o servicio, las condiciones del mercado, los objetivos comerciales y el nivel de diferenciación requerido.
     p Por tanto, segmentar permite identificar y organizar los diferentes grupos de consumidores; evaluar permite determinar cuáles pueden ser atendidos; seleccionar permite establecer el mercado meta; y definir la estrategia de cobertura determina la manera como la empresa se dirigirá a ese mercado.
-    
-
+  
 
 </template>
 

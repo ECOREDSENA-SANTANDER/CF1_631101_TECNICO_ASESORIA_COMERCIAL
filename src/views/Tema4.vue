@@ -22,7 +22,7 @@
           .titulo-sexto.color-acento-contenido.mb-3
             h5 Figura 3. 
             span Proceso de la comunicación
-        .col-lg-8         
+        .col-lg-10         
           figure
             img(src='@/assets/curso/temas/t4/2.svg', alt='Proceso de comunicación entre emisor y receptor mediante codificación, mensaje, medio y decodificación, con ruido y retroalimentación.')
     
@@ -56,7 +56,7 @@
             .col-md-12.mb-4.mb-md-0
               p.mb-0 Cualquier interferencia que pueda alterar, dificultar o distorsionar la comunicación durante el proceso.
       
-    p En el ámbito comercial, las empresas utilizan diferentes herramientas de comunicación para relacionarse con sus públicos, posicionar su oferta y apoyar el proceso de venta. Entre las principales se encuentran:
+    p En el ámbito comercial, las empresas utilizan diferentes #[b herramientas de comunicación] para relacionarse con sus públicos, posicionar su oferta y apoyar el proceso de venta. Entre las principales se encuentran:
 
     .row.justify-content-center.mb-5
       .col-lg-6(data-aos="fade-right")
@@ -80,8 +80,6 @@
       .col-lg-6.d-none.d-lg-block(data-aos="fade-left")
         img(src='@/assets/curso/temas/t4/4.png', alt='')
         
-        
-    
 
 
 </template>

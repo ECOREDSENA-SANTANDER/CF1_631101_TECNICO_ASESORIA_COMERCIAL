@@ -13,7 +13,7 @@
       )
       .bloque-texto-g__texto.p-4
         p.mb-0 Los productos y servicios necesitan estar disponibles para los clientes en el lugar, momento y condiciones adecuadas. Para lograrlo, las empresas establecen #[b canales de distribución,] es decir, las rutas que permiten conectar la oferta de una organización con sus compradores o usuarios finales. #[br] #[br]
-        p.mb-0 Un canal de distribución puede ser #[b directo,] cuando la empresa vende al cliente sin intermediarios, o indirecto, cuando participan uno o varios intermediarios, como distribuidores, mayoristas, agentes o minoristas. Estos intermediarios facilitan que los productos lleguen a diferentes mercados y puedan adquirirse en las cantidades y condiciones requeridas por los clientes.
+        p.mb-0 Un canal de distribución puede ser #[b directo,] cuando la empresa vende al cliente sin intermediarios, o #[b indirecto], cuando participan uno o varios intermediarios, como distribuidores, mayoristas, agentes o minoristas. Estos intermediarios facilitan que los productos lleguen a diferentes mercados y puedan adquirirse en las cantidades y condiciones requeridas por los clientes.
     
     .row.justify-content-center.mb-4
       .col-lg-6.mb-3.mb-lg-0(data-aos="fade-right")
@@ -80,7 +80,7 @@
     #t_2_1.titulo-segundo.color-acento-contenido(data-aos='fade-right')
       h2 2.1.	Funciones de los intermediarios en los canales de distribución
     
-    .row.justify-content-center.align-items-center.mb-5
+    .row.justify-content-center.mb-5
       .col-lg-5.d-none.d-lg-block(data-aos="fade-right")
         img(src='@/assets/curso/temas/t2/3.png', alt='')
       .col-lg-7(data-aos="fade-left")
@@ -102,6 +102,9 @@
           .row(numero="5" titulo="Distribuidor ")
             .col-md-12.mb-4.mb-md-0
               p.mb-0 Comercializa productos de una o varias empresas y puede asumir funciones relacionadas con almacenamiento, transporte, gestión de inventarios, venta y entrega en una zona o mercado determinado.
+          .row(numero="6" titulo="Concesionario ")
+            .col-md-12.mb-4.mb-md-0
+              p.mb-0 Persona o empresa autorizada por una marca o fabricante para comercializar determinados productos o servicios, de acuerdo con las condiciones establecidas mediante una relación contractual. 
     
     .subt.mb-4(data-aos='fade-right')
       img(src='@/assets/curso/temas/t1/20.svg', alt='')
@@ -183,7 +186,7 @@
             tr
               th.w-25 Tipo de canal
               th Características
-              th.w-25 Ejemplo de recorrido
+              th.w-25 Aplicación comercial
           tbody
             tr
               td.fw-bold Directo
@@ -383,7 +386,7 @@
             tr
               td(rowspan="5") #[b Sin establecimiento físico]
               td Comercio electrónico.
-              td Comercializa mediante sitios web, aplicaciones, marketplaces u otros medios digitales.
+              td Comercializa mediante sitios web, aplicaciones, #[em marketplaces] u otros medios digitales.
             tr
               td Venta directa.
               td Realiza la comercialización directamente con el consumidor fuera de un establecimiento minorista convencional.

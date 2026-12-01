@@ -329,17 +329,18 @@
         .col-lg-3.d-none.d-lg-block
           img(src='@/assets/curso/temas/t1/21.png', alt='')
         .col-lg-5
+          p Entre los principales factores que deben considerarse se encuentran:
           ul.lista-ul--color.color-primario.fa-lista
-            li 
+            li.mb-1 
               i.fas.fa-user
               span.mb-0 #[b Costos:] recursos necesarios para producir, adquirir, distribuir o comercializar el producto o servicio.
-            li 
+            li.mb-1 
               i.fas.fa-user
               span.mb-0 #[b Clientes:] necesidades, preferencias, capacidad de compra y percepción del valor de la oferta.
-            li 
+            li.mb-1 
               i.fas.fa-user
               span.mb-0 #[b Competencia:] precios y condiciones comerciales de productos o servicios similares disponibles en el mercado.
-            li 
+            li.mb-1 
               i.fas.fa-user
               span.mb-0 #[b Valor ofrecido:] beneficios y elementos diferenciadores que el cliente recibe mediante la oferta.
             li 
@@ -394,6 +395,8 @@
         img(src='@/assets/curso/temas/t1/20.svg', alt='')
         h3.mb-0.mx-3 Orientaciones para establecer el precio
       
+      p Para determinar un precio, la empresa puede seguir las siguientes orientaciones:
+
       .mb-5.bg-color-6(data-aos="fade")
         .row.justify-content-center.align-items-center
           .col-lg-5.d-none.d-lg-block
@@ -502,10 +505,7 @@
             img.w-80x.mb-4.d-none.d-lg-block(src='@/assets/curso/temas/t1/30.svg', alt='')
             p.mb-0 Por ejemplo, ante dos productos con precios diferentes, la labor del asesor no consiste únicamente en indicar cuál cuesta menos, sino en explicar sus diferencias y orientar al cliente para que identifique cuál alternativa responde mejor a sus necesidades y posibilidades.
       
-      p De esta manera, el conocimiento del precio, las estrategias y las condiciones comerciales fortalece la capacidad del asesor para informar, argumentar y orientar la decisión de compra del cliente.
-          
-
-           
+      p De esta manera, el conocimiento del precio, las estrategias y las condiciones comerciales fortalece la capacidad del asesor para informar, argumentar y orientar la decisión de compra del cliente.                  
 
 
 

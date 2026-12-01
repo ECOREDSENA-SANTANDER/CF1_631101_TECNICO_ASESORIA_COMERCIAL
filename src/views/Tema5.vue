@@ -66,8 +66,8 @@
     
     figure.mb-5(data-aos="fade-down")
       .video
-        iframe(width="560" height="315" src="https://www.youtube.com/embed/D_ltPN5Akvo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-      figcaption Video. Recolección de la información
+        iframe(width="560" height="315" src="https://www.youtube.com/embed/6IjO0x7zrRE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+      figcaption Video. Técnicas de recolección de información
 
     .subt.mb-4(data-aos='fade-right')
       img(src='@/assets/curso/temas/t1/20.svg', alt='')
@@ -75,8 +75,8 @@
     
     figure(data-aos="fade-down")
       .video
-        iframe(width="560" height="315" src="https://www.youtube.com/embed/IXkSw8ASkWU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-      figcaption Video. Recolección de la información - parte II
+        iframe(width="560" height="315" src="https://www.youtube.com/embed/eANtmEnegFQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+      figcaption Video. Recolección de la información
     
 
     Separador
@@ -209,9 +209,7 @@
         img(src='@/assets/curso/temas/t5/11.svg', alt='')
     
     p De esta manera, existe una relación directa entre los contenidos abordados: las técnicas establecen cómo obtener los datos; los instrumentos permiten recopilarlos y registrarlos; y las bases de datos facilitan su organización, almacenamiento y posterior utilización.
-
-        
-        
+             
     
 
 
