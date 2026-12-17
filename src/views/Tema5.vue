@@ -119,7 +119,7 @@
     p Después de recolectar la información, es necesario #[b organizarla y almacenarla de manera que pueda ser consultada, actualizada y analizada.] Para ello se utilizan las bases de datos.
     p Una #[b base de datos] es un conjunto organizado de datos relacionados entre sí y almacenados de manera estructurada para facilitar su consulta, actualización y análisis. En el ámbito comercial, permite gestionar información relacionada con clientes, productos, ventas, pedidos, proveedores, contactos y otras variables relevantes para la toma de decisiones.
 
-    p La información se organizaprincipalmente mediante:
+    p La información se organiza principalmente mediante:
 
     .row.justify-content-center.align-items-center.mb-5
       .col-lg-9(data-aos="fade-right")

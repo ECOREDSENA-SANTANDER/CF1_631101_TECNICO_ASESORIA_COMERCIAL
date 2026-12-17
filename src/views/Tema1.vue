@@ -7,7 +7,7 @@
           span 1
         h1 Fundamentos de mercadeo
       
-      p El mercadeo o #[em marketing] comprende el conjunto de procesos y actividades orientados a comprender las necesidades, deseos y comportamientos de los consumidores, con el propósito de desarrollar ofertas de valor que respondan de manera pertinente a las características del mercado. Para ello, las organizaciones toman decisiones relacionadas con el diseño y características de los productos o servicios, la fijación de precios, los canales de distribución y las estrategias de comunicación y promoción.
+      p El mercadeo o #[em marketing] comprende el conjunto de procesos y actividades orientados a comprender las necesidades, deseos y comportamientos de los consumidores, con el propósito de desarrollar ofertas de valor que respondan de manera pertinente a las características del mercado. Para ello, las organizaciones toman decisiones relacionadas con el diseño y las características de los productos o servicios, la fijación de precios, los canales de distribución y las estrategias de comunicación y promoción.
 
       .bloque-texto-g.color-acento-botones.p-3.p-sm-4.p-md-5.mb-4(data-aos="fade")
         .bloque-texto-g__img(
@@ -230,7 +230,7 @@
                   td Permite seleccionar la alternativa que mejor se ajuste a las necesidades.
                 tr
                   td Diseño
-                  td Puede favorecer la comodidad, facilidad de uso o adaptación a las preferencias.
+                  td Puede favorecer la comodidad, la facilidad de uso y la adaptación a las preferencias del cliente.
                 tr
                   td(rowspan="4") #[b Servicio]
                   td Rapidez
@@ -246,7 +246,7 @@
                   td Facilita la atención oportuna de solicitudes e inconvenientes.
 
       TabsB.color-acento-botones(data-aos="fade")
-        .py-4.py-md-5(titulo="Niveles del producto" :icono="require_src('@/assets/curso/temas/t1/14.svg')")
+        .py-4.py-md-5(titulo="Niveles del producto." :icono="require_src('@/assets/curso/temas/t1/14.svg')")
           .row.justify-content-center
             .col-lg-5.d-none.d-lg-block.mb-4
               img(src='@/assets/curso/temas/t1/16.png', alt='')
